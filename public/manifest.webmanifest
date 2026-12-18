@@ -1,0 +1,1 @@
+{"background_color":"#0b1026","description":"A premium lock-screen style countdown with fullscreen, keep-screen-awake and shareable links.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"name":"Countdown Lock Screen","orientation":"portrait","scope":".","short_name":"Countdown","start_url":".","theme_color":"#0b1026"}
